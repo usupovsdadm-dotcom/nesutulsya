@@ -127,6 +127,8 @@ body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;
 .sec--brick::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.75),rgba(10,10,10,.55) 40%,rgba(10,10,10,.8));pointer-events:none}
 .sec--dark{background:#0f0f0f}
 .sec>*{position:relative}
+/* секция с липкими табами: overflow:hidden ломал position:sticky (табы наезжали на заголовок) */
+.sec--sticky{overflow:visible;overflow:clip}
 .tear{position:absolute!important;left:0;width:100%;height:46px;top:-1px;z-index:4;pointer-events:none}
 .tear--b{top:auto;bottom:-1px}
 .sec-head{text-align:center;margin:0 auto clamp(40px,6vw,70px);max-width:980px}
@@ -573,7 +575,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;
 .chips a:hover,.chips a.is-active{background:var(--lime);border-color:var(--lime);color:#0d0d0d}
 
 /* услуги */
-.svc-group{max-width:1240px;margin:0 auto 70px;scroll-margin-top:calc(var(--hdr) + 90px)}
+.svc-group{max-width:1240px;margin:0 auto 70px;scroll-margin-top:calc(var(--hdr) + 100px)}
 .svc-group__t{font:400 clamp(38px,5vw,70px)/1 WetPaint,sans-serif;color:var(--yellow);margin:0 0 26px;display:flex;align-items:center;gap:16px}
 .svc-group__t small{font:700 13px Unbounded,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
 .svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px;perspective:1200px}
@@ -594,7 +596,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;
 .svc__price{font:400 clamp(30px,3vw,38px)/1 Spray,sans-serif;white-space:nowrap}
 .svc__badge{display:inline-flex;align-items:center;gap:6px;font:700 11px Unbounded,sans-serif;text-transform:uppercase;letter-spacing:.03em;background:var(--pink);color:#fff;padding:6px 10px;border-radius:999px;transform:rotate(-2deg);margin:0 0 10px;align-self:flex-start}
 .svc .btn{min-height:44px;padding:10px 18px;font-size:12px}
-.cert{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,60px);align-items:center;background:rgba(13,13,13,.85);border:2px solid var(--lime);border-radius:26px;padding:clamp(22px,3.5vw,44px);box-shadow:12px 12px 0 rgba(189,240,107,.22);scroll-margin-top:calc(var(--hdr) + 90px)}
+.cert{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,60px);align-items:center;background:rgba(13,13,13,.85);border:2px solid var(--lime);border-radius:26px;padding:clamp(22px,3.5vw,44px);box-shadow:12px 12px 0 rgba(189,240,107,.22);scroll-margin-top:calc(var(--hdr) + 100px)}
 .cert__img{width:min(260px,60vw);rotate:-4deg;box-shadow:0 0 0 3px #0d0d0d,10px 12px 0 rgba(0,0,0,.6);border-radius:14px;overflow:hidden}
 .cert h2{font:400 clamp(34px,4.6vw,64px)/1 WetPaint,sans-serif;color:var(--lime);margin:0 0 14px}
 .cert p{margin:0 0 12px;font-size:17px;color:#d8d8cf}
@@ -718,6 +720,7 @@ body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;
   .chips{top:calc(var(--hdr) - 4px);flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:0 -16px 36px;border-radius:0;border-left:0;border-right:0;scrollbar-width:none}
   .chips::-webkit-scrollbar{display:none}
   .svc-grid{grid-template-columns:1fr}
+  .svc-group{scroll-margin-top:calc(var(--hdr) + 110px)}
   .wall.wall--grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 14px;overflow:visible;margin:0;padding:10px 0}
   .wall.wall--grid .poster{width:auto;flex:none}
   .wall--grid .poster b{font-size:11px}.wall--grid .poster span{font-size:15px}
