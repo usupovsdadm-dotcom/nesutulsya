@@ -69,7 +69,7 @@ def lead_form(title, btn, select_html='', osmotr=False, alt=True):
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn--black btn--xl btn--block magnetic" type="submit"><span>{btn}</span></button>
       <p class="form__err" role="alert" hidden></p>
-      <p class="form__alt">Или сразу: <a href="{TEL}">{PHONE}</a> · <a href="{VK}" target="_blank" rel="noopener">VK</a></p>
+      <p class="form__alt">Или сразу: <a href="{TEL}">{PHONE}</a> · <a href="https://t.me/MT_nesutulsya" target="_blank" rel="noopener">Telegram</a> · <a href="https://max.ru/u/f9LHodD0cOLMzAI36uleGwtlG1o5OJuSy3wv-tKM3VBHfp3Mo9QRLDeDey0" target="_blank" rel="noopener">MAX</a> · <a href="{VK}" target="_blank" rel="noopener">VK</a></p>
       <div class="form__ok" hidden>
         <div class="form__okmark" aria-hidden="true">✓</div>
         <h3>Заявка у нас!</h3>
@@ -370,7 +370,7 @@ def build_patients():
       {shot('share-btn', 'Кнопка «Поделиться»', 288, 126)}<br>
       {shot('share-link', 'Окно со ссылкой на папку', 458, 850)}
       <p>Скопировать ссылку на папку и отправить её по электронной почте:</p>
-      <p><a class="mail" href="mailto:footsurg@mail.ru">footsurg@mail.ru</a></p>
+      <p><a class="mail" href="mailto:nesutulsya.adm@yandex.ru">nesutulsya.adm@yandex.ru</a></p>
     </article>
     <article class="hstep reveal" id="v3"><span class="hstep__n">Вариант 3</span><h3>Облачные сервисы с программой</h3>
       <p>Альтернативным вариантом является использование облачных сервисов для хранения и передачи данных (Яндекс Диск, Dropbox и других). Это удобный и простой метод.</p>
@@ -389,7 +389,7 @@ def build_patients():
       <p>Выберите нужную папку одним щелчком мыши. Появится окно с кнопкой «Поделиться»:</p>
       {shot('share-btn', 'Кнопка «Поделиться»', 288, 126)}
       <p>Затем можно скопировать ссылку на папку и отправить её по электронной почте:</p>
-      <p><a class="mail" href="mailto:k.tumarec@nesutulsya.ru">k.tumarec@nesutulsya.ru</a></p>
+      <p><a class="mail" href="mailto:nesutulsya.adm@yandex.ru">nesutulsya.adm@yandex.ru</a></p>
       {shot('share-link', 'Окно со ссылкой на папку', 458, 850)}
     </article>
   </div>

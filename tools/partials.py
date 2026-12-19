@@ -5,7 +5,13 @@ OLD = 'https://xn----itbtfwbfhb5g8a.xn--p1ai'
 PHONE = '+7 926 691-18-05'
 TEL = 'tel:+79266911805'
 VK = 'https://vk.com/nesutulsyamsk'
+TG_DIRECT = 'https://t.me/MT_nesutulsya'
+TG_CHAN = 'https://t.me/nesutulsyamsk'
+MAX_DIRECT = 'https://max.ru/u/f9LHodD0cOLMzAI36uleGwtlG1o5OJuSy3wv-tKM3VBHfp3Mo9QRLDeDey0'
+MAX_BIZ = 'https://max.ru/id772086427984_biz'
 
+TG_SVG = '<svg viewBox="0 0 24 24"><path d="M20.7 4.4 3.5 11c-1.2.5-1.2 1.1-.2 1.4l4.4 1.4 10.2-6.4c.5-.3.9-.1.6.2l-8.3 7.5-.3 4.5c.5 0 .7-.2.9-.5l2.2-2.1 4.6 3.4c.8.5 1.4.2 1.6-.8l2.9-13.9c.3-1.2-.5-1.7-1.4-1.3z"/></svg>'
+MAX_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2.5C6.8 2.5 2.5 6.5 2.5 11.5c0 2.6 1.1 4.9 2.9 6.6-.1 1.2-.5 2.5-1.2 3.4 1.6-.2 3.3-.8 4.5-1.7 1 .3 2.1.5 3.3.5 5.2 0 9.5-4 9.5-8.8S17.2 2.5 12 2.5zm0 13.8c-.8 0-1.6-.1-2.3-.4l-.4-.1-1.9 1 .4-1.8-.3-.3c-1.1-1-1.8-2.2-1.8-3.6 0-2.9 2.8-5.3 6.3-5.3s6.3 2.4 6.3 5.3-2.8 5.2-6.3 5.2z"/></svg>'
 VK_SVG = '<svg viewBox="0 0 24 24"><path d="M12.8 17.5C6.6 17.5 3.1 13.3 3 6.3h3.1c.1 5.1 2.3 7.3 4.1 7.7V6.3h2.9v4.4c1.8-.2 3.6-2.2 4.3-4.4h2.9c-.5 2.7-2.5 4.7-3.9 5.5 1.4.7 3.7 2.4 4.5 5.7h-3.2c-.7-2.2-2.4-3.9-4.6-4.1v4.1h-.3z"/></svg>'
 
 def nav_items(P, home):
@@ -57,9 +63,9 @@ def footer(P, home=False):
     <img class="ftr__logo" src="{P}assets/img/logo.webp" alt="НеСутулься" width="900" height="197" loading="lazy">
     <nav class="ftr__nav" aria-label="Карта сайта">
       <div><b>О нас</b><a href="{P if P else './'}">Главная</a><a href="{P}founder/">Основатель</a><a href="{h}#team">Специалисты</a><a href="{P}friends/">Нам доверяют</a><a href="{h}#contacts">Контакты</a></div>
-      <div><b>Услуги</b><a href="{P}shop/">Услуги и цены</a><a href="{P}application/">Онлайн</a><a href="{P}orto/">Стельки</a><a href="{P}shop/#cert">Подарочный сертификат</a><a href="{P}store/">Мерч</a></div>
+      <div><b>Услуги</b><a href="{P}shop/">Услуги и цены</a><a href="{P}orto/">Стельки</a><a href="{P}shop/#cert">Подарочный сертификат</a><a href="{P}store/">Мерч</a></div>
       <div><b>Клиентам</b><a href="{P}patients/">Отправить исследования</a><a href="{h}#faq">Вопросы</a><a href="https://music.yandex.ru/album/21096211/track/100491307" target="_blank" rel="noopener">Подкаст</a></div>
-      <div><b>Медиа</b><a href="{VK}" target="_blank" rel="noopener">VK</a><a href="https://vkvideo.ru/@club231053786" target="_blank" rel="noopener">VK Видео</a><a href="https://rutube.ru/channel/27963576/" target="_blank" rel="noopener">Rutube</a><a href="https://max.ru/id772086427984_biz" target="_blank" rel="noopener">MAX</a></div>
+      <div><b>Медиа</b><a href="{TG_CHAN}" target="_blank" rel="noopener">Telegram</a><a href="{MAX_BIZ}" target="_blank" rel="noopener">MAX</a><a href="{VK}" target="_blank" rel="noopener">VK</a><a href="https://vkvideo.ru/@club231053786" target="_blank" rel="noopener">VK Видео</a><a href="https://rutube.ru/channel/27963576/" target="_blank" rel="noopener">Rutube</a></div>
     </nav>
   </div>
   <div class="ftr__bottom">
@@ -71,7 +77,8 @@ def footer(P, home=False):
 <nav class="mbar" aria-label="Быстрые действия">
   <a href="{TEL}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Позвонить</a>
   <a href="{{ZAPIS}}" class="mbar__main">Записаться</a>
-  <a href="{VK}" target="_blank" rel="noopener">{VK_SVG.replace('<svg ', '<svg aria-hidden="true" ')}Написать</a>
+  <a href="{TG_DIRECT}" target="_blank" rel="noopener">{TG_SVG.replace('<svg ', '<svg aria-hidden="true" ')}Telegram</a>
+  <a href="{MAX_DIRECT}" target="_blank" rel="noopener">{MAX_SVG}MAX</a>
 </nav>
 
 <div class="cookie" id="cookie" role="dialog" aria-label="Использование cookies" hidden>

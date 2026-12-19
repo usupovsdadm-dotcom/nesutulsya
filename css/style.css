@@ -518,8 +518,8 @@ body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;
   .ccard__btns .btn{flex:1 1 100%}
   .goodplace{width:160px}
   .ftr{padding-bottom:30px}
-  .mbar{display:grid;grid-template-columns:1fr 1.3fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:100;background:rgba(10,10,10,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:2px solid var(--lime);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
-  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;border-radius:14px;text-decoration:none;font:700 11px Unbounded,sans-serif;color:var(--ink);background:#1a1a1a}
+  .mbar{display:grid;grid-template-columns:1fr 1.35fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:100;background:rgba(10,10,10,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:2px solid var(--lime);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:0 4px;border-radius:14px;text-decoration:none;font:700 10px Unbounded,sans-serif;color:var(--ink);background:#1a1a1a;white-space:nowrap}
   .mbar svg{width:20px;height:20px;fill:var(--lime)}
   .mbar__main{background:var(--lime)!important;color:#0d0d0d!important;font-size:13px!important;text-transform:uppercase;box-shadow:0 0 22px -4px var(--lime)}
 }
