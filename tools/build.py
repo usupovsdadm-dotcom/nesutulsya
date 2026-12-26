@@ -30,7 +30,7 @@ def page(slug, active, title, desc, body, zapis_href=None, og_title=None):
 {ftr}
 <!-- /@ftr -->
 
-<script src="{P}js/main.js?v=9" defer></script>
+<script src="{P}js/main.js?v=14" defer></script>
 </body>
 </html>
 '''
@@ -69,7 +69,7 @@ def lead_form(title, btn, select_html='', osmotr=False, alt=True):
       <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn--black btn--xl btn--block magnetic" type="submit"><span>{btn}</span></button>
       <p class="form__err" role="alert" hidden></p>
-      <p class="form__alt">Или сразу: <a href="{TEL}">{PHONE}</a> · <a href="https://t.me/MT_nesutulsya" target="_blank" rel="noopener">Telegram</a> · <a href="https://max.ru/u/f9LHodD0cOLMzAI36uleGwtlG1o5OJuSy3wv-tKM3VBHfp3Mo9QRLDeDey0" target="_blank" rel="noopener">MAX</a> · <a href="{VK}" target="_blank" rel="noopener">VK</a></p>
+      <p class="form__alt">Или сразу: <a href="{TEL}">{PHONE}</a> · <a href="https://t.me/MT_nesutulsya" target="_blank" rel="noopener">Telegram</a> · <a href="{MAX_DIRECT}" target="_blank" rel="noopener">MAX</a> · <a href="{VK}" target="_blank" rel="noopener">VK</a></p>
       <div class="form__ok" hidden>
         <div class="form__okmark" aria-hidden="true">✓</div>
         <h3>Заявка у нас!</h3>
@@ -263,7 +263,7 @@ def build_orto():
 
 # ---------------------------------------------------------------- ОСНОВАТЕЛЬ (/founder)
 def build_founder():
-    art = f'<figure class="photo-frame" style="margin:0"><img src="{P}assets/img/founder-photo.webp" alt="Кирилл Михайлович Тумарец" width="805" height="1100" fetchpriority="high"></figure>'
+    art = f'<figure class="photo-frame" style="margin:0"><img src="{P}assets/img/founder-photo.webp?v=3" alt="Кирилл Михайлович Тумарец" width="720" height="960" fetchpriority="high"></figure>'
     body = phero('КИРИЛЛ ТУМАРЕЦ', None, crumbs='Основатель', label='Основатель · ведущий реабилитолог', art=art, glitch=True, long=True)
     body = body.replace('</h1>' + SCRIB, '</h1>' + SCRIB + '<p class="fhero__name reveal">Кирилл Михайлович</p><blockquote class="fquote reveal">Если вы находитесь на данном сайте, вы однозначно в поиске хорошего специалиста, который поможет разобраться и исправить возникшие проблемы с опорно-двигательным аппаратом. Совместно со специалистами мастерской — квалифицированными и опытными, проверенными временем — мы работаем для решения ваших проблем и улучшения качества жизни.</blockquote>', 1)
     docs = [('dip_mag', 'Диплом магистра МГАФК', '-5deg'), ('dip_bak', 'Диплом бакалавра МГАФК', '3deg'), ('dip_med', 'Диплом медицинского брата', '-2deg'), ('dip_rent', 'Сертификат: рентгенология', '4deg'), ('dip_pk', 'Повышение квалификации: рентгенология', '-3deg')]
@@ -370,7 +370,7 @@ def build_patients():
       {shot('share-btn', 'Кнопка «Поделиться»', 288, 126)}<br>
       {shot('share-link', 'Окно со ссылкой на папку', 458, 850)}
       <p>Скопировать ссылку на папку и отправить её по электронной почте:</p>
-      <p><a class="mail" href="mailto:nesutulsya.adm@yandex.ru">nesutulsya.adm@yandex.ru</a></p>
+      <p><a class="mail" href="mailto:nesutulsya.mrt@yandex.ru">nesutulsya.mrt@yandex.ru</a></p>
     </article>
     <article class="hstep reveal" id="v3"><span class="hstep__n">Вариант 3</span><h3>Облачные сервисы с программой</h3>
       <p>Альтернативным вариантом является использование облачных сервисов для хранения и передачи данных (Яндекс Диск, Dropbox и других). Это удобный и простой метод.</p>
@@ -389,7 +389,7 @@ def build_patients():
       <p>Выберите нужную папку одним щелчком мыши. Появится окно с кнопкой «Поделиться»:</p>
       {shot('share-btn', 'Кнопка «Поделиться»', 288, 126)}
       <p>Затем можно скопировать ссылку на папку и отправить её по электронной почте:</p>
-      <p><a class="mail" href="mailto:nesutulsya.adm@yandex.ru">nesutulsya.adm@yandex.ru</a></p>
+      <p><a class="mail" href="mailto:nesutulsya.mrt@yandex.ru">nesutulsya.mrt@yandex.ru</a></p>
       {shot('share-link', 'Окно со ссылкой на папку', 458, 850)}
     </article>
   </div>
@@ -510,7 +510,7 @@ def patch_index():
     s = re.sub(r'<!-- @ftr -->.*?<!-- /@ftr -->', lambda m: '<!-- @ftr -->\n' + ftr + '\n<!-- /@ftr -->', s, flags=re.S)
     open(p, 'w', encoding='utf8').write(s); print('patched index.html')
 
-PAGES = ['', 'shop', 'founder', 'friends', 'orto', 'store', 'patients', 'application', 'privacy', 'cookie', 'ps', 'oferta']
+PAGES = ['', 'shop', 'founder', 'friends', 'orto', 'store', 'patients', 'privacy', 'cookie', 'ps', 'oferta']
 def sitemap():
     urls = ''.join(f'<url><loc>{BASE}{(s + "/") if s else ""}</loc></url>\n' for s in PAGES)
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf8').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')

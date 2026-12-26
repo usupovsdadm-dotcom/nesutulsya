@@ -7,7 +7,7 @@ TEL = 'tel:+79266911805'
 VK = 'https://vk.com/nesutulsyamsk'
 TG_DIRECT = 'https://t.me/MT_nesutulsya'
 TG_CHAN = 'https://t.me/nesutulsyamsk'
-MAX_DIRECT = 'https://max.ru/u/f9LHodD0cOLMzAI36uleGwtlG1o5OJuSy3wv-tKM3VBHfp3Mo9QRLDeDey0'
+MAX_DIRECT = 'https://max.ru/id772086427984_1_bot'
 MAX_BIZ = 'https://max.ru/id772086427984_biz'
 
 TG_SVG = '<svg viewBox="0 0 24 24"><path d="M20.7 4.4 3.5 11c-1.2.5-1.2 1.1-.2 1.4l4.4 1.4 10.2-6.4c.5-.3.9-.1.6.2l-8.3 7.5-.3 4.5c.5 0 .7-.2.9-.5l2.2-2.1 4.6 3.4c.8.5 1.4.2 1.6-.8l2.9-13.9c.3-1.2-.5-1.7-1.4-1.3z"/></svg>'
@@ -37,7 +37,7 @@ def _links(P, home, active):
 def header(P, active, zapis_href, home=False):
     logo_href = '#top' if home else (P if P else './')
     return f'''<header class="hdr" id="hdr">
-  <a class="hdr__logo" href="{logo_href}" aria-label="НеСутулься — на главную"><img src="{P}assets/img/logo.webp" alt="НеСутулься" width="900" height="197"></a>
+  <a class="hdr__logo" href="{logo_href}" aria-label="НеСутулься — на главную"><img src="{P}assets/img/logo-circle.webp?v=1" alt="НеСутулься" width="256" height="256"></a>
   <nav class="hdr__nav" aria-label="Разделы сайта">
     {_links(P, home, active)}
   </nav>
@@ -117,13 +117,13 @@ def head(P, slug, title, desc, og_title=None):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{P}assets/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="{P}assets/favicon-32.png">
-<link rel="apple-touch-icon" href="{P}assets/apple-touch-icon.png">
-<link rel="preload" href="{P}assets/fonts/wetpaint.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{P}assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{P}assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{P}css/style.css?v=11">
+<link rel="icon" href="{P}assets/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{P}assets/favicon-32.png?v=2">
+<link rel="apple-touch-icon" href="{P}assets/apple-touch-icon.png?v=2">
+<link rel="preload" href="{P}assets/fonts/wetpaint.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{P}assets/fonts/unbounded.woff2?v=2" as="font" type="font/woff2" crossorigin fetchpriority="high">
+<link rel="preload" href="{P}assets/fonts/manrope.woff2?v=2" as="font" type="font/woff2" crossorigin fetchpriority="high">
+<link rel="stylesheet" href="{P}css/style.css?v=14">
 </head>'''
 
 SCRIB = '<svg class="scrib" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M3 15 C 40 4, 80 22, 120 12 S 200 4, 240 14 S 285 18, 297 9" pathLength="1"/></svg>'

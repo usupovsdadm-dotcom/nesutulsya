@@ -4,7 +4,7 @@
 
   // ====== НАСТРОЙКИ ======
   // URL обработчика формы (POST, JSON {name, phone, page}). Пусто — форма показывает «успех» и предлагает позвонить.
-  var FORM_ENDPOINT = '';
+  var FORM_ENDPOINT = 'https://158-160-175-130.sslip.io/api/hooks/booking/_DZSgG6wu0yx1mhC9fXKv2jt';
   var WORK_FROM = 10, WORK_TO = 21; // часы работы по Москве
 
   var $ = function (s, c) { return (c || document).querySelector(s); };
