@@ -266,8 +266,8 @@ def build_founder():
     art = f'<figure class="photo-frame" style="margin:0"><img src="{P}assets/img/founder-photo.webp?v=3" alt="Кирилл Михайлович Тумарец" width="720" height="960" fetchpriority="high"></figure>'
     body = phero('КИРИЛЛ ТУМАРЕЦ', None, crumbs='Основатель', label='Основатель · ведущий реабилитолог', art=art, glitch=True, long=True)
     body = body.replace('</h1>' + SCRIB, '</h1>' + SCRIB + '<p class="fhero__name reveal">Кирилл Михайлович</p><blockquote class="fquote reveal">Если вы находитесь на данном сайте, вы однозначно в поиске хорошего специалиста, который поможет разобраться и исправить возникшие проблемы с опорно-двигательным аппаратом. Совместно со специалистами мастерской — квалифицированными и опытными, проверенными временем — мы работаем для решения ваших проблем и улучшения качества жизни.</blockquote>', 1)
-    docs = [('dip_mag', 'Диплом магистра МГАФК', '-5deg'), ('dip_bak', 'Диплом бакалавра МГАФК', '3deg'), ('dip_med', 'Диплом медицинского брата', '-2deg'), ('dip_rent', 'Сертификат: рентгенология', '4deg'), ('dip_pk', 'Повышение квалификации: рентгенология', '-3deg')]
-    dh = ''.join(f'<button class="polaroid" style="--r:{r}" data-full="{P}assets/img/docs/{d}.webp" aria-label="Открыть: {t}"><img src="{P}assets/img/docs/{d}-t.webp" alt="{t}" width="420" height="310" loading="lazy" decoding="async"><span>{t}</span></button>' for d, t, r in docs)
+    docs = [('doc1', 'Диплом медбрата', 'Мед. колледж №3 · 2012', '-4deg', 438), ('doc2', 'Сертификат: рентгенология', 'ФМБЦ им. Бурназяна · 2017', '3deg', 438), ('doc3', 'Повышение квалификации: лабораторное дело в рентгенологии, 432 ч', 'ФМБЦ им. Бурназяна · 2017', '-2deg', 438), ('doc4', 'Диплом бакалавра АФК', 'МГАФК · 2018', '4deg', 465), ('doc5', 'Диплом магистра АФК', 'МГАФК · 2025', '-3deg', 465), ('doc6', 'Кинезиоспециалист: физическая реабилитация', 'Мед. академия им. Боткина · 2026', '2deg', 465)]
+    dh = ''.join(f'<button class="polaroid" style="--r:{r}" data-full="{P}assets/img/docs/{d}.webp" aria-label="Открыть: {t}, {sub}"><img src="{P}assets/img/docs/{d}-t.webp" alt="{t}, {sub}" width="620" height="{h}" loading="lazy" decoding="async"><span>{t}<br><small>{sub}</small></span></button>' for d, t, sub, r, h in docs)
     body += f'''
 <section class="sec sec--concrete" id="about">
   {sec_head('ДАВАЙТЕ ЗНАКОМИТЬСЯ БЛИЖЕ')}
@@ -293,7 +293,7 @@ def build_founder():
 
 <section class="sec sec--dark" id="docs">
   {sec_head('ОБРАЗОВАНИЕ', 'Дипломы и сертификаты — нажми, чтобы открыть.')}
-  <div class="docs" aria-label="Документы об образовании" style="margin-top:0">{dh}</div>
+  <div class="docs docs--big" aria-label="Документы об образовании" style="margin-top:0">{dh}</div>
 </section>
 
 <section class="sec sec--concrete" id="podcast">
